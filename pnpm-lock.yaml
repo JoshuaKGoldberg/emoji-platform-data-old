@@ -330,8 +330,8 @@ importers:
         specifier: ^11.0.0
         version: 11.0.0
       emojipedia:
-        specifier: ^0.4.0
-        version: 0.4.0(graphql@16.15.0)
+        specifier: ^0.5.0
+        version: 0.5.2(graphql@16.15.0)
       fast-glob:
         specifier: ^3.3.3
         version: 3.3.3
@@ -1671,9 +1671,6 @@ packages:
     resolution: {integrity: sha512-bZMt5Mw4GgsMmnOZ5mHsHzyexC5JgzDbyMk5P0/RMqVPbK9sL+qOQyTGO95xCWQ8VhUzCbTdKkgcgGuofaVjuw==}
     engines: {node: '>= 12.0.0'}
 
-  cross-fetch@3.2.0:
-    resolution: {integrity: sha512-Q+xVJLoGOeIMXZmbUK4HYk+69cQH6LudR0Vu/pRm2YlU/hDV9CiS0gKUMaWY5f2NeUH9C1nV3bsTlCo0FsTV1Q==}
-
   cross-spawn@7.1.2:
     resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
@@ -1763,8 +1760,8 @@ packages:
   emoji-toolkit@11.0.0:
     resolution: {integrity: sha512-YO5DSxA601c4NhC09AG3Sr5KM4IB7cyyvumTUMJ2cM6NhQOmgIAp1vGNR9hnInGdtPojXD4deTNDZ5vxrH1AKg==}
 
-  emojipedia@0.4.0:
-    resolution: {integrity: sha512-s8bo94m029HU9nLpupGa+sZeViYzN71QlrVmFUk1fwsUwYVhitaDdS6nzYUXGFVm5oVNL/UKqhRr8jXL7w6oKQ==}
+  emojipedia@0.5.2:
+    resolution: {integrity: sha512-VeVmRma4/TWAcOxtwHjQSIAE6V25RE27AA57MZn8eE0SnY4beFhz/InMLwi8CM6AeK0BDUMM+zlliz0+BzjWBw==}
     engines: {node: '>=18'}
 
   enhanced-resolve@5.27.3:
@@ -2073,8 +2070,8 @@ packages:
   graceful-fs@4.2.12:
     resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
 
-  graphql-request@6.1.0:
-    resolution: {integrity: sha512-p+XPfS4q7aIpKVcgmnZKhMNqhltk20hfXtkaIkTfjjmiKMJ5xrt5c743cL03y/K7y1rg3WrIC49xGiEQ4mxdNw==}
+  graphql-request@7.4.0:
+    resolution: {integrity: sha512-xfr+zFb/QYbs4l4ty0dltqiXIp07U6sl+tOKAb0t50/EnQek6CVVBLjETXi+FghElytvgaAWtIOt3EV7zLzIAQ==}
     peerDependencies:
       graphql: 14 - 16
 
@@ -2483,15 +2480,6 @@ packages:
     resolution: {integrity: sha512-kKHJhxwpR/Okycz4HhQKKlhWe4ASEfPgkSWNmKFHd7+ezuQlxkA5cM3+XkBPvm1gmHen3w53qsYAv+8GwRrBlg==}
     engines: {node: '>=18'}
 
-  node-fetch@2.7.0:
-    resolution: {integrity: sha512-c4FRfUm/dbcWZ7U+1Wq0AwCyFL+3nt2bEw05wfxSz+DWpWsitgmSgYmy2dQdWyKC1694ELPqMs/YzUSNozLt8A==}
-    engines: {node: 4.x || >=6.0.0}
-    peerDependencies:
-      encoding: ^0.1.0
-    peerDependenciesMeta:
-      encoding:
-        optional: true
-
   npm-package-arg@13.0.2:
     resolution: {integrity: sha512-IciCE3SY3uE84Ld8WZU23gAPPV9rIYod4F+rc+vJ7h7cwAJt9Vk6TVsK60ry7Uj3SRS3bqRRIGuTp9YVlk6WNA==}
     engines: {node: ^20.17.0 || >=22.9.0}
@@ -2783,9 +2771,6 @@ packages:
     resolution: {integrity: sha512-41wJyvKep3yT2tyPqX/4blcfybknGB4D+oETKLs7Q76UiPqRpUJK3hr1nxelyYO0PHKVzJwlu0aCeEAsGI6rpw==}
     engines: {node: '>=20'}
 
-  tr46@0.0.3:
-    resolution: {integrity: sha512-N3WMsuqV66lT30CrXNbEjx4GEwlow3v6rr4mCcv6prnfwhS01rkgyFdjPNBYd9br7LpXV1+Emh01fHnq2Gdgrw==}
-
   ts-api-utils@2.5.0:
     resolution: {integrity: sha512-OJ/ibxhPlqrMM0UiNHJ/0CKQkoKF243/AEmplt3qpRgkW8VG7IfOS41h7V8TjITqdByHzrjcS/2si+y4lIh8NA==}
     engines: {node: '>=18.12'}
@@ -2959,12 +2944,6 @@ packages:
   walk-up-path@4.0.0:
     resolution: {integrity: sha512-3hu+tD8YzSLGuFYtPRb48vdhKMi0KQV5sn+uWr8+7dMEq/2G/dtLrdDinkLjqq5TIbIBjYJ4Ax/n3YiaW7QM8A==}
     engines: {node: 20 || >=22}
-
-  webidl-conversions@3.0.1:
-    resolution: {integrity: sha512-2JAn3z8AR6rjK8Sm8orRC0h/bcl/DqL7tRPdGZ4I1CjdF+EaMLmYxBHyXuKL849eucPFhvBoxMsflfOb8kxaeQ==}
-
-  whatwg-url@5.0.0:
-    resolution: {integrity: sha512-saE57nupxk6v3HY35+jzBwYa0rKSy0XR8JSxZPwgLr7ys0IBzhGviA1/TUGJLmSVqs8pb9AnvICXEuOHLprYTw==}
 
   which@2.0.2:
     resolution: {integrity: sha512-BLI3Tl1TW3Pvl70l3yq3Y64i+awpwXqsGBYWkkqMtnbXgrMD+yj7rhW0kuEDxzJaYXGjEW5ogapKNMEKNMjibA==}
@@ -4093,12 +4072,6 @@ snapshots:
 
   comment-parser@1.4.11: {}
 
-  cross-fetch@3.2.0:
-    dependencies:
-      node-fetch: 2.7.0
-    transitivePeerDependencies:
-      - encoding
-
   cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
@@ -4224,14 +4197,13 @@ snapshots:
 
   emoji-toolkit@11.0.0: {}
 
-  emojipedia@0.4.0(graphql@16.15.0):
+  emojipedia@0.5.2(graphql@16.15.0):
     dependencies:
       change-case: 5.4.4
-      graphql-request: 6.1.0(graphql@16.15.0)
+      graphql-request: 7.4.0(graphql@16.15.0)
       p-throttle: 6.2.0
       unicode-emoji-json: 0.4.0
     transitivePeerDependencies:
-      - encoding
       - graphql
 
   enhanced-resolve@5.27.3:
@@ -4608,13 +4580,10 @@ snapshots:
 
   graceful-fs@4.2.12: {}
 
-  graphql-request@6.1.0(graphql@16.15.0):
+  graphql-request@7.4.0(graphql@16.15.0):
     dependencies:
       '@graphql-typed-document-node/core': 3.3.0(graphql@16.15.0)
-      cross-fetch: 3.2.0
       graphql: 16.15.0
-    transitivePeerDependencies:
-      - encoding
 
   graphql@16.15.0: {}
 
@@ -5182,10 +5151,6 @@ snapshots:
 
   natural-orderby@5.0.0: {}
 
-  node-fetch@2.7.0:
-    dependencies:
-      whatwg-url: 5.0.0
-
   npm-package-arg@13.0.2:
     dependencies:
       hosted-git-info: 9.0.3
@@ -5485,8 +5450,6 @@ snapshots:
       '@sindresorhus/base62': 1.0.0
       reserved-identifiers: 1.2.0
 
-  tr46@0.0.3: {}
-
   ts-api-utils@2.5.0(typescript@6.0.3):
     dependencies:
       typescript: 6.0.3
@@ -5611,13 +5574,6 @@ snapshots:
   vscode-uri@3.2.0: {}
 
   walk-up-path@4.0.0: {}
-
-  webidl-conversions@3.0.1: {}
-
-  whatwg-url@5.0.0:
-    dependencies:
-      tr46: 0.0.3
-      webidl-conversions: 3.0.1
 
   which@2.0.2:
     dependencies:
