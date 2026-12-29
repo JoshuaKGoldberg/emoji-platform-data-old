@@ -330,8 +330,8 @@ importers:
         specifier: ^11.0.0
         version: 11.0.0
       emojipedia:
-        specifier: ^0.5.0
-        version: 0.5.2(graphql@16.15.0)
+        specifier: ^0.6.0
+        version: 0.6.2(graphql@16.15.0)
       fast-glob:
         specifier: ^3.3.3
         version: 3.3.3
@@ -1760,9 +1760,9 @@ packages:
   emoji-toolkit@11.0.0:
     resolution: {integrity: sha512-YO5DSxA601c4NhC09AG3Sr5KM4IB7cyyvumTUMJ2cM6NhQOmgIAp1vGNR9hnInGdtPojXD4deTNDZ5vxrH1AKg==}
 
-  emojipedia@0.5.2:
-    resolution: {integrity: sha512-VeVmRma4/TWAcOxtwHjQSIAE6V25RE27AA57MZn8eE0SnY4beFhz/InMLwi8CM6AeK0BDUMM+zlliz0+BzjWBw==}
-    engines: {node: '>=18'}
+  emojipedia@0.6.2:
+    resolution: {integrity: sha512-HQTXf70I3Wqzf41kbUSDX9V8Kc6nV1FasP52iqTqVJCZIIShwhiy93MUBneAiZ+ZndZcr5Ka8i3m+2jdO7Edaw==}
+    engines: {node: '>=22.22.2'}
 
   enhanced-resolve@5.27.3:
     resolution: {integrity: sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==}
@@ -2510,9 +2510,9 @@ packages:
     resolution: {integrity: sha512-LaNjtRWUBY++zB5nE/NwcaoMylSPk+S+ZHNB1TzdbMJMny6dynpAGt7X/tl/QYq3TIeE6nxHppbo2LGymrG5Pw==}
     engines: {node: '>=10'}
 
-  p-throttle@6.2.0:
-    resolution: {integrity: sha512-NCKkOVj6PZa6NiTmfvGilDdf6vO1rFCD3KDnkHko8dTOtkpk4cSR/VTAhhLMG9aiQ7/A9HYgEDNmxzf6hxzR3g==}
-    engines: {node: '>=18'}
+  p-throttle@8.1.1:
+    resolution: {integrity: sha512-xxWFBUyvbrQ10XC3VAr0SoXoOCKXqCX/yvbFIkBE98upphHFwjIKR6AId13ZH3jngFfF6yK43QTOtrngYAmFMA==}
+    engines: {node: '>=20'}
 
   package-json-scripts-portability@0.0.4:
     resolution: {integrity: sha512-uTFLbf4VURfTIfU1Or1iA0DmF+bC5KmwPXK/kRCgGcHc8ctf7tMh4OvHqyHvd1jCEkjbop67J1sZmp+p4iDDnw==}
@@ -2819,8 +2819,8 @@ packages:
     resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
 
-  unicode-emoji-json@0.4.0:
-    resolution: {integrity: sha512-lVNOwh2AnmbwqtSrEVjAWKQoVzWgyWmXVqPuPkPfKb0tnA0+uYN/4ILCTdy9IRj/+3drAVhmjwjNJQr2dhCwnA==}
+  unicode-emoji-json@0.9.0:
+    resolution: {integrity: sha512-HdrQW/7SdbXUsTd8uTATv7LvQJkCSgbAgRCDCtOhQ6xn3EAx+xZHQtRniOXWJK3ywIqPegkNhP4U4EbuFsiQng==}
 
   unist-util-is@6.0.1:
     resolution: {integrity: sha512-LsiILbtBETkDz8I9p1dQ0uyRUWuaQzd/cuEeS1hoRSyW5E5XGmTzlwY1OrNzzakGowI9Dr/I8HVaw4hTtnxy8g==}
@@ -4197,12 +4197,12 @@ snapshots:
 
   emoji-toolkit@11.0.0: {}
 
-  emojipedia@0.5.2(graphql@16.15.0):
+  emojipedia@0.6.2(graphql@16.15.0):
     dependencies:
       change-case: 5.4.4
       graphql-request: 7.4.0(graphql@16.15.0)
-      p-throttle: 6.2.0
-      unicode-emoji-json: 0.4.0
+      p-throttle: 8.1.1
+      unicode-emoji-json: 0.9.0
     transitivePeerDependencies:
       - graphql
 
@@ -5225,7 +5225,7 @@ snapshots:
     dependencies:
       p-limit: 3.1.0
 
-  p-throttle@6.2.0: {}
+  p-throttle@8.1.1: {}
 
   package-json-scripts-portability@0.0.4:
     dependencies:
@@ -5492,7 +5492,7 @@ snapshots:
 
   undici@8.14.1: {}
 
-  unicode-emoji-json@0.4.0: {}
+  unicode-emoji-json@0.9.0: {}
 
   unist-util-is@6.0.1:
     dependencies:
